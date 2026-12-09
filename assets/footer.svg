@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="52" viewBox="0 0 1080 52" role="img" aria-label="Footer signature">
+  <style>
+    .ft-line { stroke: #1e3026; }
+    .ft-dot { fill: #4ade80; }
+    .ft-text { fill: #64748b; }
+    .ft-handle { fill: #4ade80; }
+    @media (prefers-color-scheme: light) {
+      .ft-line { stroke: #d0d7de; }
+      .ft-dot { fill: #15803d; }
+      .ft-text { fill: #57606a; }
+      .ft-handle { fill: #15803d; }
+    }
+  </style>
+  <line class="ft-line" x1="0" y1="6" x2="1080" y2="6" stroke-width="1"/>
+  <circle class="ft-dot" cx="8" cy="30" r="3"/>
+  <text class="ft-text" x="20" y="34" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12">DHAKA, BANGLADESH (UTC+6)  ·  CLEAN CODE. EFFICIENT SOLUTIONS.</text>
+  <text class="ft-handle" x="1080" y="34" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="12">@sholayman99</text>
+</svg>

@@ -1,41 +1,35 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Md. Sholayman, full-stack developer" />
+  <img src="assets/hero-bento.gif" width="100%" alt="Md. Sholayman — Full-Stack Software Engineer animated bento hero" />
 </p>
 
-<img src="assets/label-about.svg" width="100%" alt="About" />
-
-I build full-stack web applications with the MERN stack, and I care about the parts that don't show up in a demo: structure, naming, and how a codebase holds up as it grows.
-
-**Building** &nbsp;&mdash;&nbsp; scalable web applications with MongoDB, Express, React and Node  
-**Learning** &nbsp;&mdash;&nbsp; advanced JavaScript patterns and system architecture  
-**For fun** &nbsp;&mdash;&nbsp; algorithmic problem solving  
-**Reach me** &nbsp;&mdash;&nbsp; [sholayman.dev@gmail.com](mailto:sholayman.dev@gmail.com)
-
-<br />
-
-<img src="assets/label-stack.svg" width="100%" alt="Stack" />
-
-<img src="assets/stack.svg" width="100%" alt="Languages: C, JavaScript, TypeScript. Frontend: React, Next.js, Redux, HTML5, CSS3, Tailwind CSS. Backend: Node.js, Express.js, MongoDB, Prisma. Tooling: Git, VS Code, WebStorm, Vercel." />
-
-<br />
-
-<img src="assets/label-activity.svg" width="100%" alt="Activity" />
-
-<p>
-  <img height="190" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sholayman99&show_icons=false&hide_border=false&include_all_commits=true&count_private=true&bg_color=0a0f0d&border_color=1f2e27&title_color=4ade80&text_color=c9d1d9&ring_color=4ade80&rank_icon=percentile" />
-  <img height="190" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sholayman99&layout=compact&bg_color=0a0f0d&border_color=1f2e27&title_color=4ade80&text_color=c9d1d9" />
+<p align="center">
+  <img src="assets/bento-identity.svg" width="100%" alt="Engineering philosophy and 6-year developer trajectory" />
 </p>
 
-<img width="100%" alt="Contribution calendar" src="assets/calendar.svg" />
+<p align="center">
+  <img src="assets/bento-stack.svg" width="100%" alt="Core tech stack across TypeScript, React, Next.js, Node.js, MongoDB, Prisma, Redis, and Docker" />
+</p>
 
-<br />
+<p align="center">
+  <a href="https://mdsholayman.vercel.app"><img src="assets/work-commerce.svg" width="32%" alt="Commerce and payment systems" /></a>&#160;&#160;<a href="https://mdsholayman.vercel.app"><img src="assets/work-ai.svg" width="32%" alt="AI conversational interfaces" /></a>&#160;&#160;<a href="https://github.com/sholayman99?tab=repositories"><img src="assets/work-oss.svg" width="32%" alt="Open source repositories and lab" /></a>
+</p>
 
-<img src="assets/label-contact.svg" width="100%" alt="Contact" />
+<p align="center">
+  <img src="assets/bento-telemetry.svg" width="100%" alt="12-month contribution momentum and cadence telemetry" />
+</p>
 
-<p>
-  <a href="mailto:sholayman.dev@gmail.com"><img src="assets/btn-email.svg" alt="Email" /></a>&nbsp;
-  <a href="https://mdsholayman.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" /></a>&nbsp;
-  <a href="https://bd.linkedin.com/in/md-sholayman-626776229"><img src="assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://x.com/MdSholayman99"><img src="assets/btn-x.svg" alt="X" /></a>&nbsp;
-  <a href="https://www.instagram.com/sholayman_99"><img src="assets/btn-instagram.svg" alt="Instagram" /></a>
+<p align="center">
+  <img src="assets/calendar.svg" width="100%" alt="365-day GitHub contribution heatmap for @sholayman99" />
+</p>
+
+<p align="center">
+  <a href="https://mdsholayman.vercel.app"><img src="assets/dock-portfolio.svg" alt="Portfolio" /></a>&nbsp;
+  <a href="mailto:sholayman.dev@gmail.com"><img src="assets/dock-email.svg" alt="Email" /></a>&nbsp;
+  <a href="https://bd.linkedin.com/in/md-sholayman-626776229"><img src="assets/dock-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/MdSholayman99"><img src="assets/dock-x.svg" alt="X" /></a>&nbsp;
+  <a href="https://www.instagram.com/sholayman_99"><img src="assets/dock-instagram.svg" alt="Instagram" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Dhaka, Bangladesh — Clean code, efficient solutions" />
 </p>

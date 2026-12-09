@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="276" viewBox="0 0 1080 276" role="img" aria-label="Engineering philosophy and 6-year trajectory">
+  <defs>
+    <pattern id="id-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.024"/>
+    </pattern>
+    <radialGradient id="id-glow1" cx="0.12" cy="0.1" r="0.65">
+      <stop offset="0" stop-color="#4ade80" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="id-glow2" cx="0.88" cy="0.9" r="0.65">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tl-line" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ade80" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#14532d" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Transparent outer canvas so cards float natively on GitHub Dark & Light -->
+  <!-- Left Bento Tile: Philosophy -->
+  <g transform="translate(0, 4)">
+    <rect width="664" height="268" rx="18" fill="#0a100d"/>
+    <rect width="664" height="268" rx="18" fill="url(#id-grid)"/>
+    <rect width="664" height="268" rx="18" fill="url(#id-glow1)"/>
+    <rect x="0.6" y="0.6" width="662.8" height="266.8" rx="17.4" fill="none" stroke="#1d2e25" stroke-width="1.2"/>
+
+    <!-- Eyebrow -->
+    <rect x="30" y="28" width="16" height="2" rx="1" fill="#4ade80"/>
+    <text x="54" y="33" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#4ade80">01 · ENGINEERING PHILOSOPHY</text>
+
+    <!-- Headline -->
+    <text x="30" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.4" fill="#f8fafc">Software built to stay clean long after v1 ships.</text>
+
+    <!-- Body Copy -->
+    <text x="30" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">Across 6+ years of writing code and 2+ years shipping production web</text>
+    <text x="30" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">applications, I focus on what users feel indirectly: predictable</text>
+    <text x="30" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">architecture, crisp API contracts, fast queries, and frictionless UI.</text>
+
+    <!-- Focus Pills -->
+    <g transform="translate(30, 200)">
+      <rect x="0" y="0" width="160" height="34" rx="9" fill="#0e1713" stroke="#1e3026"/>
+      <circle cx="15" cy="17" r="3" fill="#4ade80"/>
+      <text x="27" y="21.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" fill="#cbd5e1">Clean Architecture</text>
+
+      <rect x="170" y="0" width="134" height="34" rx="9" fill="#0e1713" stroke="#1e3026"/>
+      <circle cx="185" cy="17" r="3" fill="#34d399"/>
+      <text x="197" y="21.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" fill="#cbd5e1">Type-Safe APIs</text>
+
+      <rect x="314" y="0" width="154" height="34" rx="9" fill="#0e1713" stroke="#1e3026"/>
+      <circle cx="329" cy="17" r="3" fill="#4ade80"/>
+      <text x="341" y="21.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" fill="#cbd5e1">Query Performance</text>
+
+      <rect x="478" y="0" width="128" height="34" rx="9" fill="#0e1713" stroke="#1e3026"/>
+      <circle cx="493" cy="17" r="3" fill="#86efac"/>
+      <text x="505" y="21.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" fill="#cbd5e1">UI &amp; DX Craft</text>
+    </g>
+  </g>
+
+  <!-- Right Bento Tile: 6-Year Trajectory -->
+  <g transform="translate(678, 4)">
+    <rect width="402" height="268" rx="18" fill="#0a100d"/>
+    <rect width="402" height="268" rx="18" fill="url(#id-glow2)"/>
+    <rect x="0.6" y="0.6" width="400.8" height="266.8" rx="17.4" fill="none" stroke="#1d2e25" stroke-width="1.2"/>
+
+    <rect x="28" y="28" width="16" height="2" rx="1" fill="#4ade80"/>
+    <text x="52" y="33" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#4ade80">02 · TRAJECTORY</text>
+
+    <!-- Timeline Spine -->
+    <rect x="37" y="72" width="2" height="148" rx="1" fill="url(#tl-line)"/>
+
+    <!-- Milestone 1 -->
+    <circle cx="38" cy="76" r="6" fill="#0e1713" stroke="#4ade80" stroke-width="2"/>
+    <circle cx="38" cy="76" r="2.2" fill="#4ade80"/>
+    <text x="58" y="74" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" font-weight="700" fill="#4ade80">2024 — PRESENT · 2+ YRS PRO</text>
+    <text x="58" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f1f5f9">Full-Stack Production Systems</text>
+    <text x="58" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Shipping commerce, SaaS &amp; AI web apps</text>
+
+    <!-- Milestone 2 -->
+    <circle cx="38" cy="145" r="5.5" fill="#0e1713" stroke="#34d399" stroke-width="1.8"/>
+    <text x="58" y="143" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" font-weight="600" fill="#6ee7b7">2022 — FULL-STACK CRAFT</text>
+    <text x="58" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">MERN, Next.js &amp; TypeScript</text>
+    <text x="58" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">System design, auth &amp; state architecture</text>
+
+    <!-- Milestone 3 -->
+    <circle cx="38" cy="212" r="5" fill="#0e1713" stroke="#22c55e" stroke-width="1.5"/>
+    <text x="58" y="210" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="11.5" font-weight="600" fill="#86efac">2020 — FOUNDATIONS · 6+ YRS</text>
+    <text x="58" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#cbd5e1">C, Algorithms &amp; Core CS</text>
+  </g>
+</svg>
