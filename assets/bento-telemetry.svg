@@ -43,6 +43,6 @@
 
     <rect x="216" y="124" width="176" height="62" rx="11" fill="#0e1713" stroke="#1e3026"/>
     <text x="230" y="147" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="10.5" fill="#64748b">CURRENT STREAK</text>
-    <text x="230" y="172" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="17" font-weight="700" fill="#86efac">3d <tspan font-size="11" fill="#64748b">· 2026-12-10</tspan></text>
+    <text x="230" y="172" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" font-size="17" font-weight="700" fill="#86efac">3d <tspan font-size="11" fill="#64748b">· 2026-12-11</tspan></text>
   </g>
 </svg>
